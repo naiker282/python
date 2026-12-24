@@ -1,5 +1,7 @@
 my_dict = {"name": "Alice", "Age": 30}
 
+my_dict.clear()
+
 print(my_dict["name"])
 
 my_dict["city"] = "Phnom Penh"
