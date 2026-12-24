@@ -7,3 +7,5 @@ b = 29
 
 
 print("From naroto branch ")
+
+a = 10
